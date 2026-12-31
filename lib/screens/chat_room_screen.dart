@@ -15,15 +15,8 @@ import '../utils/formatters.dart';
 import '../widgets/app_dialogs.dart';
 import '../widgets/badges.dart';
 import '../widgets/product_image.dart';
-import '../widgets/selectable_chip.dart';
 import '../widgets/status_views.dart';
 import 'product_detail_screen.dart';
-
-const List<String> _buyerQuickReplies = [
-  'Masih ada?',
-  'Bisa nego?',
-  'Bisa COD di mana?',
-];
 
 class ChatRoomScreen extends StatefulWidget {
   const ChatRoomScreen({super.key, required this.conversationId});
@@ -99,15 +92,6 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
     }
     _typingTimer?.cancel();
     _typingTimer = Timer(_typingIdle, _stopTyping);
-  }
-
-  void _fillComposer(String text) {
-    _composer.value = TextEditingValue(
-      text: text,
-      selection: TextSelection.collapsed(offset: text.length),
-    );
-    _composerFocus.requestFocus();
-    _onComposerChanged(text);
   }
 
   void _send() {
@@ -232,7 +216,6 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
     }
 
     final userId = user?.id;
-    final isBuyer = user?.role.isBuyer ?? false;
     final counterpart = userId == null ? conversation.seller : conversation.counterpartFor(userId);
     final isOnline = chat.isOnline(counterpart.id);
     final isCounterpartTyping = chat.typingUserIds(conversation.id).isNotEmpty;
@@ -250,7 +233,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(
-                fontFamily: 'PlusJakartaSans',
+                fontFamily: 'Montserrat',
                 fontSize: 16.5,
                 height: 1.2,
                 fontWeight: FontWeight.w700,
@@ -293,7 +276,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
             ),
             if (!chat.connected) _ConnectionBanner(reconnectedBefore: chat.hasConnected),
             Expanded(
-              child: _buildMessages(chat: chat, conversationId: conversation.id, isBuyer: isBuyer),
+              child: _buildMessages(chat: chat, conversationId: conversation.id),
             ),
             _buildComposer(canSend: canSend),
           ],
@@ -305,7 +288,6 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
   Widget _buildMessages({
     required ChatProvider chat,
     required String conversationId,
-    required bool isBuyer,
   }) {
     final messages = chat.messagesFor(conversationId);
     final loading = chat.isLoadingMessages(conversationId) && messages == null;
@@ -332,7 +314,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
 
     final typing = chat.typingUserIds(conversationId).isNotEmpty;
     if (messages.isEmpty && !typing) {
-      return _EmptyChatHint(isBuyer: isBuyer, onQuickReply: _fillComposer);
+      return const SizedBox.shrink();
     }
 
     final entries = <_ChatEntry>[];
@@ -430,7 +412,7 @@ class _ChatRoomScreenState extends State<ChatRoomScreen> {
                 }) =>
                     null,
                 style: const TextStyle(
-                  fontFamily: 'PlusJakartaSans',
+                  fontFamily: 'Montserrat',
                   fontSize: 14.5,
                   height: 1.4,
                   color: AppColors.ink,
@@ -497,7 +479,7 @@ class _PresenceLine extends StatelessWidget {
       return const Text(
         'Sedang mengetik...',
         style: TextStyle(
-          fontFamily: 'PlusJakartaSans',
+          fontFamily: 'Montserrat',
           fontSize: 12,
           height: 1.2,
           fontWeight: FontWeight.w600,
@@ -514,7 +496,7 @@ class _PresenceLine extends StatelessWidget {
           Text(
             'Online',
             style: TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 12,
               height: 1.2,
               fontWeight: FontWeight.w600,
@@ -527,7 +509,7 @@ class _PresenceLine extends StatelessWidget {
     return const Text(
       'Offline',
       style: TextStyle(
-        fontFamily: 'PlusJakartaSans',
+        fontFamily: 'Montserrat',
         fontSize: 12,
         height: 1.2,
         fontWeight: FontWeight.w500,
@@ -575,7 +557,7 @@ class _ProductContextBar extends StatelessWidget {
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(
-                        fontFamily: 'PlusJakartaSans',
+                        fontFamily: 'Montserrat',
                         fontSize: 13.5,
                         height: 1.3,
                         fontWeight: FontWeight.w700,
@@ -590,7 +572,7 @@ class _ProductContextBar extends StatelessWidget {
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        fontFamily: 'PlusJakartaSans',
+                        fontFamily: 'Montserrat',
                         fontSize: 12.5,
                         height: 1.3,
                         fontWeight: FontWeight.w600,
@@ -641,7 +623,7 @@ class _ConnectionBanner extends StatelessWidget {
                     ? 'Koneksi terputus. Pesan belum bisa dikirim.'
                     : 'Menghubungkan ke chat...',
                 style: TextStyle(
-                  fontFamily: 'PlusJakartaSans',
+                  fontFamily: 'Montserrat',
                   fontSize: 12.5,
                   height: 1.3,
                   fontWeight: FontWeight.w600,
@@ -652,92 +634,6 @@ class _ConnectionBanner extends StatelessWidget {
           ],
         ),
       ),
-    );
-  }
-}
-
-class _EmptyChatHint extends StatelessWidget {
-  const _EmptyChatHint({required this.isBuyer, required this.onQuickReply});
-
-  final bool isBuyer;
-  final ValueChanged<String> onQuickReply;
-
-  @override
-  Widget build(BuildContext context) {
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        return SingleChildScrollView(
-          physics: const AlwaysScrollableScrollPhysics(),
-          padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 20),
-          child: ConstrainedBox(
-            constraints: BoxConstraints(
-              minHeight: constraints.maxHeight > 40 ? constraints.maxHeight - 40 : 0,
-            ),
-            child: Center(
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 320),
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Container(
-                      width: 56,
-                      height: 56,
-                      decoration: const BoxDecoration(color: AppColors.fill, shape: BoxShape.circle),
-                      child: const Icon(
-                        Icons.waving_hand_outlined,
-                        size: 24,
-                        color: AppColors.ink,
-                      ),
-                    ),
-                    const SizedBox(height: 14),
-                    const Text(
-                      'Mulai percakapan',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        fontFamily: 'PlusJakartaSans',
-                        fontSize: 16,
-                        height: 1.3,
-                        fontWeight: FontWeight.w800,
-                        color: AppColors.ink,
-                      ),
-                    ),
-                    const SizedBox(height: 6),
-                    Text(
-                      isBuyer
-                          ? 'Tanyakan stok, kondisi barang, atau ajukan tawar harga.'
-                          : 'Balas pertanyaan pembeli soal barang ini.',
-                      textAlign: TextAlign.center,
-                      style: const TextStyle(
-                        fontFamily: 'PlusJakartaSans',
-                        fontSize: 13.5,
-                        height: 1.5,
-                        color: AppColors.muted,
-                      ),
-                    ),
-                    if (isBuyer) ...[
-                      const SizedBox(height: 16),
-                      Wrap(
-                        alignment: WrapAlignment.center,
-                        spacing: 8,
-                        runSpacing: 8,
-                        children: [
-                          for (final reply in _buyerQuickReplies)
-                            SelectableChip(
-                              label: reply,
-                              selected: false,
-                              dense: true,
-                              onSelected: () => onQuickReply(reply),
-                            ),
-                        ],
-                      ),
-                    ],
-                  ],
-                ),
-              ),
-            ),
-          ),
-        );
-      },
     );
   }
 }
@@ -781,7 +677,7 @@ class _DaySeparator extends StatelessWidget {
           child: Text(
             formatDayLabel(day),
             style: const TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 11.5,
               height: 1.25,
               fontWeight: FontWeight.w600,
@@ -821,7 +717,7 @@ class _TypingBubble extends StatelessWidget {
           child: const Text(
             'Sedang mengetik...',
             style: TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 13.5,
               height: 1.4,
               fontStyle: FontStyle.italic,
@@ -889,7 +785,7 @@ class _MessageBubble extends StatelessWidget {
                       Text(
                         message.text,
                         style: TextStyle(
-                          fontFamily: 'PlusJakartaSans',
+                          fontFamily: 'Montserrat',
                           fontSize: 14.5,
                           height: 1.45,
                           color: foreground,
@@ -902,7 +798,7 @@ class _MessageBubble extends StatelessWidget {
                           Text(
                             formatClock(message.createdAt),
                             style: TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 11,
                               height: 1.2,
                               fontWeight: FontWeight.w500,
@@ -943,7 +839,7 @@ class _MessageBubble extends StatelessWidget {
                         Text(
                           'Gagal dikirim. Coba lagi',
                           style: TextStyle(
-                            fontFamily: 'PlusJakartaSans',
+                            fontFamily: 'Montserrat',
                             fontSize: 12,
                             height: 1.25,
                             fontWeight: FontWeight.w600,
@@ -962,7 +858,7 @@ class _MessageBubble extends StatelessWidget {
                     child: Text(
                       'Buang',
                       style: TextStyle(
-                        fontFamily: 'PlusJakartaSans',
+                        fontFamily: 'Montserrat',
                         fontSize: 12,
                         height: 1.25,
                         fontWeight: FontWeight.w700,

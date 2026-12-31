@@ -47,7 +47,7 @@ class StatusView extends StatelessWidget {
                 title,
                 textAlign: TextAlign.center,
                 style: const TextStyle(
-                  fontFamily: 'PlusJakartaSans',
+                  fontFamily: 'Montserrat',
                   fontSize: 16.5,
                   height: 1.3,
                   fontWeight: FontWeight.w800,
@@ -59,7 +59,7 @@ class StatusView extends StatelessWidget {
                 message,
                 textAlign: TextAlign.center,
                 style: const TextStyle(
-                  fontFamily: 'PlusJakartaSans',
+                  fontFamily: 'Montserrat',
                   fontSize: 13.5,
                   height: 1.5,
                   color: AppColors.muted,

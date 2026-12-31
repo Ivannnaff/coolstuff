@@ -1,27 +1,37 @@
 import 'package:flutter/material.dart';
 
+/// Vintage palette: burgundy corduroy, gold stars, tan leopard, dark roast.
+/// Gold and tan only sit on dark surfaces or as fills with dark text; on the
+/// cream background they are too light to carry readable text.
 class AppColors {
   const AppColors._();
 
-  static const Color background = Color(0xFFFAFAFA);
-  static const Color surface = Color(0xFFFFFFFF);
-  static const Color ink = Color(0xFF1C1C1C);
-  static const Color muted = Color(0xFF737373);
-  static const Color accent = Color(0xFFA8462B);
-  static const Color accentDeep = Color(0xFF8A3520);
-  static const Color accentSoft = Color(0xFFF6E7E1);
-  static const Color accentOnInk = Color(0xFFF2B8A3);
-  static const Color online = Color(0xFF2F8F5B);
+  static const Color primary = Color(0xFF6B1A1A);
+  static const Color primaryDeep = Color(0xFF4E1111);
+  static const Color primarySoft = Color(0xFFF4E3DD);
+  static const Color gold = Color(0xFFD4A843);
+  static const Color tan = Color(0xFFC4954A);
+  static const Color darkSurface = Color(0xFF2C1A0E);
+
+  static const Color background = Color(0xFFFBF7F0);
+  static const Color surface = Color(0xFFFFFDF8);
+  static const Color ink = darkSurface;
+  static const Color muted = Color(0xFF6E5A4C);
+  static const Color accent = primary;
+  static const Color accentDeep = primaryDeep;
+  static const Color accentSoft = primarySoft;
+  static const Color accentOnInk = gold;
+  static const Color online = Color(0xFF3E7A48);
   static const Color danger = Color(0xFFB3261E);
-  static const Color dangerSoft = Color(0xFFFBEAE8);
-  static const Color line = Color(0xFFE7E3DE);
-  static const Color lineStrong = Color(0xFFD6D1CA);
-  static const Color fill = Color(0xFFF1EEEB);
-  static const Color fillStrong = Color(0xFFE6E2DD);
+  static const Color dangerSoft = Color(0xFFFAE6E2);
+  static const Color line = Color(0xFFE7DAC7);
+  static const Color lineStrong = Color(0xFFD4C0A5);
+  static const Color fill = Color(0xFFF3EBDD);
+  static const Color fillStrong = Color(0xFFE8DBC8);
 }
 
-const String _sans = 'PlusJakartaSans';
-const String _serif = 'DMSerifDisplay';
+const String _sans = 'Montserrat';
+const String _serif = 'Fraunces';
 
 ThemeData buildAppTheme() {
   final baseScheme = ColorScheme.fromSeed(
@@ -34,12 +44,12 @@ ThemeData buildAppTheme() {
     onPrimary: Colors.white,
     primaryContainer: AppColors.accentSoft,
     onPrimaryContainer: AppColors.accentDeep,
-    secondary: AppColors.ink,
-    onSecondary: Colors.white,
+    secondary: AppColors.tan,
+    onSecondary: AppColors.darkSurface,
     secondaryContainer: AppColors.fill,
     onSecondaryContainer: AppColors.ink,
-    tertiary: AppColors.accentDeep,
-    onTertiary: Colors.white,
+    tertiary: AppColors.gold,
+    onTertiary: AppColors.darkSurface,
     error: AppColors.danger,
     onError: Colors.white,
     errorContainer: AppColors.dangerSoft,
@@ -56,9 +66,9 @@ ThemeData buildAppTheme() {
     outlineVariant: AppColors.line,
     shadow: Colors.black,
     scrim: Colors.black,
-    inverseSurface: AppColors.ink,
-    onInverseSurface: Colors.white,
-    inversePrimary: AppColors.accentOnInk,
+    inverseSurface: AppColors.darkSurface,
+    onInverseSurface: Color(0xFFFFFDF8),
+    inversePrimary: AppColors.gold,
     surfaceTint: Colors.transparent,
   );
 
@@ -255,10 +265,10 @@ ThemeData buildAppTheme() {
     ),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
-        backgroundColor: AppColors.ink,
+        backgroundColor: AppColors.primary,
         foregroundColor: Colors.white,
         disabledBackgroundColor: AppColors.fillStrong,
-        disabledForegroundColor: const Color(0xFF6F6B67),
+        disabledForegroundColor: const Color(0xFF7A6A5C),
         minimumSize: const Size(64, 52),
         padding: const EdgeInsets.symmetric(horizontal: 20),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
@@ -321,7 +331,7 @@ ThemeData buildAppTheme() {
         fontFamily: _sans,
         fontSize: 14.5,
         height: 1.45,
-        color: Color(0xFF4A4642),
+        color: AppColors.muted,
       ),
       actionsPadding: const EdgeInsets.fromLTRB(12, 0, 12, 10),
     ),

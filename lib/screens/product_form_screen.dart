@@ -404,7 +404,7 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
                               child: Text(
                                 'Rasio foto',
                                 style: TextStyle(
-                                  fontFamily: 'PlusJakartaSans',
+                                  fontFamily: 'Montserrat',
                                   fontSize: 13.5,
                                   fontWeight: FontWeight.w700,
                                   color: AppColors.ink,
@@ -420,7 +420,7 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
                               child: Text(
                                 '${formatAspectRatio(_imageAspectRatio)} · ${_ratioShapeLabel(_imageAspectRatio)}',
                                 style: const TextStyle(
-                                  fontFamily: 'PlusJakartaSans',
+                                  fontFamily: 'Montserrat',
                                   fontSize: 12,
                                   height: 1.2,
                                   fontWeight: FontWeight.w700,
@@ -556,7 +556,7 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
                         const Text(
                           'Kondisi',
                           style: TextStyle(
-                            fontFamily: 'PlusJakartaSans',
+                            fontFamily: 'Montserrat',
                             fontSize: 13.5,
                             height: 1.3,
                             fontWeight: FontWeight.w700,
@@ -581,7 +581,7 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
                           Text(
                             conditionError,
                             style: const TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 12,
                               height: 1.35,
                               fontWeight: FontWeight.w500,
@@ -693,7 +693,7 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
                     'Preview foto tampil di sini',
                     textAlign: TextAlign.center,
                     style: TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: 12.5,
                       height: 1.35,
                       fontWeight: FontWeight.w600,
@@ -705,7 +705,7 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
                     'Isi URL gambar yang valid',
                     textAlign: TextAlign.center,
                     style: TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: 11.5,
                       height: 1.35,
                       color: AppColors.muted,
@@ -765,7 +765,7 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
                         Text(
                           'Preview tidak tersedia',
                           style: TextStyle(
-                            fontFamily: 'PlusJakartaSans',
+                            fontFamily: 'Montserrat',
                             fontSize: 12,
                             fontWeight: FontWeight.w600,
                             color: AppColors.muted,
@@ -790,7 +790,7 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
               child: Text(
                 'Preview · ${formatAspectRatio(_imageAspectRatio)} · ${_ratioShapeLabel(_imageAspectRatio)}',
                 style: const TextStyle(
-                  fontFamily: 'PlusJakartaSans',
+                  fontFamily: 'Montserrat',
                   fontSize: 11,
                   height: 1.2,
                   fontWeight: FontWeight.w600,
@@ -806,7 +806,7 @@ class _ProductFormScreenState extends State<ProductFormScreen> {
 }
 
 const TextStyle _ratioHintStyle = TextStyle(
-  fontFamily: 'PlusJakartaSans',
+  fontFamily: 'Montserrat',
   fontSize: 11.5,
   height: 1.3,
   fontWeight: FontWeight.w500,
@@ -825,7 +825,7 @@ class _SectionLabel extends StatelessWidget {
       child: Text(
         text,
         style: const TextStyle(
-          fontFamily: 'PlusJakartaSans',
+          fontFamily: 'Montserrat',
           fontSize: 14,
           height: 1.3,
           fontWeight: FontWeight.w800,

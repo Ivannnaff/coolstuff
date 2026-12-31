@@ -252,7 +252,7 @@ class _DemoAccountsPanel extends StatelessWidget {
                 const Text(
                   'Akun demo',
                   style: TextStyle(
-                    fontFamily: 'PlusJakartaSans',
+                    fontFamily: 'Montserrat',
                     fontSize: 14,
                     fontWeight: FontWeight.w800,
                     color: AppColors.ink,
@@ -268,7 +268,7 @@ class _DemoAccountsPanel extends StatelessWidget {
                   child: const Text(
                     'Mode mock',
                     style: TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: 11,
                       fontWeight: FontWeight.w700,
                       color: AppColors.muted,
@@ -284,7 +284,7 @@ class _DemoAccountsPanel extends StatelessWidget {
             child: Text(
               'Ketuk salah satu untuk mengisi form. Password semua akun: $kDemoPassword',
               style: const TextStyle(
-                fontFamily: 'PlusJakartaSans',
+                fontFamily: 'Montserrat',
                 fontSize: 12.5,
                 height: 1.45,
                 color: AppColors.muted,
@@ -309,7 +309,7 @@ class _DemoAccountsPanel extends StatelessWidget {
                             Text(
                               account.label,
                               style: const TextStyle(
-                                fontFamily: 'PlusJakartaSans',
+                                fontFamily: 'Montserrat',
                                 fontSize: 13,
                                 fontWeight: FontWeight.w700,
                                 color: AppColors.ink,
@@ -319,7 +319,7 @@ class _DemoAccountsPanel extends StatelessWidget {
                             Text(
                               account.email,
                               style: const TextStyle(
-                                fontFamily: 'PlusJakartaSans',
+                                fontFamily: 'Montserrat',
                                 fontSize: 12.5,
                                 fontWeight: FontWeight.w500,
                                 color: AppColors.muted,

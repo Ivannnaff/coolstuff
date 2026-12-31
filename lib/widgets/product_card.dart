@@ -64,7 +64,7 @@ class ProductCard extends StatelessWidget {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: 14.5,
                       height: 1.2,
                       fontWeight: FontWeight.w800,
@@ -84,7 +84,7 @@ class ProductCard extends StatelessWidget {
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(
-                fontFamily: 'PlusJakartaSans',
+                fontFamily: 'Montserrat',
                 fontSize: 13,
                 height: 1.32,
                 fontWeight: FontWeight.w500,
@@ -97,7 +97,7 @@ class ProductCard extends StatelessWidget {
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(
-                fontFamily: 'PlusJakartaSans',
+                fontFamily: 'Montserrat',
                 fontSize: 11.5,
                 height: 1.3,
                 fontWeight: FontWeight.w500,
@@ -121,17 +121,17 @@ class DiscountPill extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
       decoration: BoxDecoration(
-        color: AppColors.accentSoft,
+        color: AppColors.gold,
         borderRadius: BorderRadius.circular(6),
       ),
       child: Text(
         '-$percent%',
         style: const TextStyle(
-          fontFamily: 'PlusJakartaSans',
+          fontFamily: 'Montserrat',
           fontSize: 10.5,
           height: 1.15,
           fontWeight: FontWeight.w800,
-          color: AppColors.accentDeep,
+          color: AppColors.darkSurface,
         ),
       ),
     );
@@ -205,7 +205,7 @@ class _StockBadge extends StatelessWidget {
       child: const Text(
         'Stok habis',
         style: TextStyle(
-          fontFamily: 'PlusJakartaSans',
+          fontFamily: 'Montserrat',
           fontSize: 10.5,
           height: 1.15,
           fontWeight: FontWeight.w700,

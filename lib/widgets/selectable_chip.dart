@@ -43,11 +43,11 @@ class SelectableChip extends StatelessWidget {
                   child: Text(
                     label,
                     style: TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: dense ? 12.5 : 13,
                       height: 1.15,
                       fontWeight: selected ? FontWeight.w700 : FontWeight.w600,
-                      color: selected ? Colors.white : AppColors.ink,
+                      color: selected ? AppColors.gold : AppColors.ink,
                     ),
                   ),
                 ),

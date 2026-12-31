@@ -233,7 +233,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
                                   child: Text(
                                     isLoading ? 'Memuat barang...' : '${visible.length} barang',
                                     style: const TextStyle(
-                                      fontFamily: 'PlusJakartaSans',
+                                      fontFamily: 'Montserrat',
                                       fontSize: 12.5,
                                       fontWeight: FontWeight.w600,
                                       color: AppColors.muted,
@@ -381,7 +381,7 @@ class _ConditionOptionTile extends StatelessWidget {
       title: Text(
         label,
         style: TextStyle(
-          fontFamily: 'PlusJakartaSans',
+          fontFamily: 'Montserrat',
           fontSize: 14.5,
           fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
           color: AppColors.ink,

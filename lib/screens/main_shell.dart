@@ -190,7 +190,7 @@ class _NavButton extends StatelessWidget {
     final semanticLabel = badgeCount > 0
         ? '${destination.label}, $badgeCount belum dibaca'
         : destination.label;
-    final foreground = selected ? Colors.white : AppColors.muted;
+    final foreground = selected ? AppColors.gold : AppColors.muted;
 
     return Semantics(
       button: true,
@@ -208,7 +208,7 @@ class _NavButton extends StatelessWidget {
               curve: Curves.easeOut,
               height: 48,
               decoration: BoxDecoration(
-                color: selected ? AppColors.ink : Colors.transparent,
+                color: selected ? AppColors.darkSurface : Colors.transparent,
                 borderRadius: BorderRadius.circular(24),
               ),
               child: Column(
@@ -236,7 +236,7 @@ class _NavButton extends StatelessWidget {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: 10.5,
                       height: 1.15,
                       fontWeight: selected ? FontWeight.w700 : FontWeight.w600,

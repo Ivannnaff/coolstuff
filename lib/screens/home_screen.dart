@@ -254,7 +254,7 @@ class _HomeHeader extends StatelessWidget {
                           child: Text(
                             user.initials,
                             style: const TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 12.5,
                               fontWeight: FontWeight.w800,
                               color: Colors.white,
@@ -290,7 +290,7 @@ class _BuyerIntro extends StatelessWidget {
         Text(
           'Halo, $firstName',
           style: const TextStyle(
-            fontFamily: 'PlusJakartaSans',
+            fontFamily: 'Montserrat',
             fontSize: 13.5,
             fontWeight: FontWeight.w600,
             color: AppColors.muted,
@@ -321,7 +321,7 @@ class _SellerIntro extends StatelessWidget {
         Text(
           'Halo, $firstName',
           style: const TextStyle(
-            fontFamily: 'PlusJakartaSans',
+            fontFamily: 'Montserrat',
             fontSize: 13.5,
             fontWeight: FontWeight.w600,
             color: AppColors.muted,
@@ -403,7 +403,7 @@ class _StatCard extends StatelessWidget {
           Text(
             value,
             style: const TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 22,
               height: 1.15,
               fontWeight: FontWeight.w800,
@@ -416,7 +416,7 @@ class _StatCard extends StatelessWidget {
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: const TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 12,
               fontWeight: FontWeight.w600,
               color: AppColors.muted,

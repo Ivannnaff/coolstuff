@@ -119,7 +119,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                    fontFamily: 'PlusJakartaSans',
+                    fontFamily: 'Montserrat',
                     fontSize: 14,
                     height: 1.35,
                     fontWeight: FontWeight.w600,
@@ -138,7 +138,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     Text(
                       'Aktif',
                       style: const TextStyle(
-                        fontFamily: 'PlusJakartaSans',
+                        fontFamily: 'Montserrat',
                         fontSize: 14,
                         height: 1.35,
                         fontWeight: FontWeight.w700,
@@ -170,7 +170,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       child: Text(
                         'Aplikasi berjalan dengan data demo di perangkat ini. Reset untuk kembali ke akun dan barang contoh.',
                         style: TextStyle(
-                          fontFamily: 'PlusJakartaSans',
+                          fontFamily: 'Montserrat',
                           fontSize: 12.5,
                           height: 1.5,
                           color: AppColors.muted,
@@ -276,7 +276,7 @@ class _IdentityCard extends StatelessWidget {
               child: Text(
                 user.initials,
                 style: const TextStyle(
-                  fontFamily: 'PlusJakartaSans',
+                  fontFamily: 'Montserrat',
                   fontSize: 19,
                   fontWeight: FontWeight.w800,
                   color: Colors.white,
@@ -294,7 +294,7 @@ class _IdentityCard extends StatelessWidget {
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                    fontFamily: 'PlusJakartaSans',
+                    fontFamily: 'Montserrat',
                     fontSize: 17.5,
                     height: 1.25,
                     fontWeight: FontWeight.w800,
@@ -308,7 +308,7 @@ class _IdentityCard extends StatelessWidget {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                    fontFamily: 'PlusJakartaSans',
+                    fontFamily: 'Montserrat',
                     fontSize: 13,
                     height: 1.35,
                     fontWeight: FontWeight.w400,
@@ -325,7 +325,7 @@ class _IdentityCard extends StatelessWidget {
                   child: Text(
                     user.role.label,
                     style: TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: 11.5,
                       height: 1.2,
                       fontWeight: FontWeight.w700,
@@ -354,7 +354,7 @@ class _SectionLabel extends StatelessWidget {
       child: Text(
         text,
         style: const TextStyle(
-          fontFamily: 'PlusJakartaSans',
+          fontFamily: 'Montserrat',
           fontSize: 13,
           height: 1.3,
           fontWeight: FontWeight.w800,
@@ -406,7 +406,7 @@ class _AccountRow extends StatelessWidget {
             child: Text(
               label,
               style: const TextStyle(
-                fontFamily: 'PlusJakartaSans',
+                fontFamily: 'Montserrat',
                 fontSize: 13,
                 height: 1.35,
                 fontWeight: FontWeight.w500,

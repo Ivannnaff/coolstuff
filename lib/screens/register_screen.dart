@@ -145,7 +145,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         const Text(
                           'Daftar sebagai',
                           style: TextStyle(
-                            fontFamily: 'PlusJakartaSans',
+                            fontFamily: 'Montserrat',
                             fontSize: 13.5,
                             fontWeight: FontWeight.w700,
                             color: AppColors.ink,
@@ -204,7 +204,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                                   child: Text(
                                     'Akun penjual perlu aktivasi dengan kode OTP 6 digit sebelum bisa menambah barang.',
                                     style: TextStyle(
-                                      fontFamily: 'PlusJakartaSans',
+                                      fontFamily: 'Montserrat',
                                       fontSize: 12.5,
                                       height: 1.45,
                                       fontWeight: FontWeight.w500,
@@ -412,7 +412,7 @@ class _RoleCard extends StatelessWidget {
                   Text(
                     title,
                     style: const TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: 15,
                       fontWeight: FontWeight.w800,
                       color: AppColors.ink,
@@ -422,7 +422,7 @@ class _RoleCard extends StatelessWidget {
                   Text(
                     description,
                     style: const TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: 12,
                       height: 1.42,
                       fontWeight: FontWeight.w400,
