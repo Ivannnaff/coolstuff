@@ -19,7 +19,7 @@ class MockRepository implements AppRepository {
   MockRepository._(this._prefs, this._store);
 
   static const String _storageKey = 'coolstuff_mock_db_v1';
-  static const int _storeVersion = 1;
+  static const int _storeVersion = 2;
   static const Duration _otpTtl = Duration(minutes: 10);
   static const Duration _otpCooldown = Duration(seconds: 60);
   static const int _otpMaxAttempts = 5;
@@ -869,7 +869,7 @@ class _MockStore {
         id: 'm1',
         conversationId: 'c1',
         senderId: 'u1',
-        text: 'Halo, headphone Aurora ini masih ada?',
+        text: "Halo, jaket denim Levi's ini masih ada?",
         isRead: true,
         createdAt: conversationCreatedAt,
       ),
@@ -877,7 +877,7 @@ class _MockStore {
         id: 'm2',
         conversationId: 'c1',
         senderId: 'u2',
-        text: 'Masih ada, kak. Kondisi mulus, lengkap dengan kotak.',
+        text: 'Masih ada, kak. Kondisi mulus, semua kancing lengkap.',
         isRead: true,
         createdAt: conversationCreatedAt.add(const Duration(minutes: 5)),
       ),
@@ -1011,50 +1011,50 @@ List<ThriftItem> _seedProducts() {
   return [
     item(
       id: 'p1',
-      title: 'Headphone Nirkabel Aurora',
+      title: "Jaket Denim Levi's 70507",
       description:
-          'Headphone over-ear dengan driver 40 mm, noise cancelling aktif, dan baterai hingga 30 jam. '
-          'Earcup lembut, kondisi terawat, pemakaian pribadi.',
-      price: 550000,
-      originalPrice: 1200000,
+          "Jaket denim Levi's seri 70507 dengan potongan boxy khas 90an. "
+          'Denim tebal sudah melunak, semua kancing lengkap, tanpa sobek atau tambalan.',
+      price: 385000,
+      originalPrice: 950000,
       imageUrl:
-          'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80',
+          'https://images.unsplash.com/photo-1551537482-f2075a1d41f2?auto=format&fit=crop&w=800&q=80',
       aspectRatio: 1.0,
-      category: 'Elektronik',
+      category: 'Outerwear',
       condition: 'Bagus',
-      size: 'All Size',
+      size: 'L',
       stock: 1,
       createdAt: DateTime.utc(2026, 12, 20, 8),
     ),
     item(
       id: 'p2',
-      title: 'Sneakers Urban Stride',
+      title: 'Kemeja Chambray 90an',
       description:
-          'Sneakers kasual dengan upper knit ringan dan sol karet anti-slip. '
-          'Pemakaian beberapa kali, kondisi like new, ukuran 42.',
-      price: 425000,
-      originalPrice: 1100000,
+          'Kemeja chambray biru muda dengan potongan santai khas 90an. '
+          'Bahan adem, warna belum pudar, cocok dipakai tunggal atau dilapis.',
+      price: 165000,
+      originalPrice: 450000,
       imageUrl:
-          'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80',
+          'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80',
       aspectRatio: 1.05,
-      category: 'Sepatu',
+      category: 'Atasan',
       condition: 'Like New',
-      size: '42',
+      size: 'M',
       stock: 1,
       createdAt: DateTime.utc(2026, 12, 21, 8),
     ),
     item(
       id: 'p3',
-      title: 'Jam Tangan Minimalis Nord',
+      title: 'Sweater Rajut Klasik Oat',
       description:
-          'Jam tangan analog dengan dial bersih dan strap kulit sintetis. '
-          'Desain minimalis, jarang dipakai, kondisi like new.',
-      price: 275000,
-      originalPrice: 650000,
+          'Sweater rajut krem dengan detail rumbai di bagian bawah. '
+          'Rajutan tebal dan lembut, tidak ada benang yang tertarik, nyaman untuk cuaca sejuk.',
+      price: 175000,
+      originalPrice: 480000,
       imageUrl:
-          'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80',
-      aspectRatio: 0.8,
-      category: 'Aksesoris',
+          'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80',
+      aspectRatio: 0.9,
+      category: 'Atasan',
       condition: 'Like New',
       size: 'All Size',
       stock: 2,
@@ -1062,52 +1062,52 @@ List<ThriftItem> _seedProducts() {
     ),
     item(
       id: 'p4',
-      title: 'Tas Ransel Explorer 20L',
+      title: 'Celana Jeans Hitam 501',
       description:
-          'Ransel 20 liter dengan kompartemen laptop 14 inci dan bahan tahan air. '
-          'Kondisi bagus, semua resleting berfungsi.',
-      price: 310000,
-      originalPrice: 750000,
+          'Celana jeans hitam potongan lurus dengan ukuran pinggang 32. '
+          'Jahitan kuat, warna masih pekat, ada tanda pemakaian wajar di bagian bawah.',
+      price: 210000,
+      originalPrice: 550000,
       imageUrl:
-          'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80',
-      aspectRatio: 0.85,
-      category: 'Tas',
-      condition: 'Bagus',
-      size: 'All Size',
+          'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80',
+      aspectRatio: 1.0,
+      category: 'Bawahan',
+      condition: 'Minor',
+      size: '32',
       stock: 1,
       createdAt: DateTime.utc(2026, 12, 23, 8),
     ),
     item(
       id: 'p5',
-      title: 'Kamera Mirrorless Snap M50',
+      title: 'Dress Bunga Midi Seventies',
       description:
-          'Kamera mirrorless 24 MP dengan video 4K dan layar sentuh lipat. '
-          'Termasuk lensa kit 15-45 mm, ada bekas pemakaian wajar.',
-      price: 4250000,
-      originalPrice: 7800000,
+          'Dress midi merah bermotif bunga dengan ikat pinggang senada. '
+          'Potongan A-line, resleting belakang berfungsi baik, bahan ringan dan tidak menerawang.',
+      price: 195000,
+      originalPrice: 520000,
       imageUrl:
-          'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80',
-      aspectRatio: 1.2,
-      category: 'Elektronik',
-      condition: 'Minor',
-      size: 'All Size',
+          'https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80',
+      aspectRatio: 0.8,
+      category: 'Dress',
+      condition: 'Like New',
+      size: 'S',
       stock: 1,
       createdAt: DateTime.utc(2026, 12, 24, 8),
     ),
     item(
       id: 'p6',
-      title: 'Kacamata Hitam Voyager',
+      title: 'Jaket Kulit Asli 90an',
       description:
-          'Kacamata hitam dengan lensa UV400 dan frame ringan berbahan acetate. '
-          'Kondisi like new, sudah termasuk case.',
-      price: 150000,
-      originalPrice: 420000,
+          'Jaket kulit asli warna hitam dengan lapisan dalam rapi. '
+          'Kulit masih lentur, resleting dan jahitan lengkap, sudah dirawat rutin.',
+      price: 420000,
+      originalPrice: 1250000,
       imageUrl:
-          'https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=800&q=80',
-      aspectRatio: 0.75,
-      category: 'Aksesoris',
-      condition: 'Like New',
-      size: 'All Size',
+          'https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80',
+      aspectRatio: 1.1,
+      category: 'Outerwear',
+      condition: 'Bagus',
+      size: 'M',
       stock: 3,
       createdAt: DateTime.utc(2026, 12, 25, 8),
     ),

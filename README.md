@@ -1,8 +1,11 @@
 # coolstuff
 
-Aplikasi mobile Flutter untuk jual beli barang preloved. Pembeli bisa menjelajah
-barang, menyimpan wishlist, dan bertransaksi lewat chat dengan penjual. Penjual
-mengaktifkan lapaknya dengan OTP lalu mengelola barang dagangannya.
+Aplikasi mobile Flutter untuk jual beli pakaian vintage preloved. Pembeli bisa
+menjelajah barang, menyimpan wishlist, dan bertransaksi lewat chat dengan
+penjual. Penjual mengaktifkan lapaknya dengan OTP lalu mengelola barang
+dagangannya.
+
+Kategori barang: Outerwear, Atasan, Bawahan, Dress, Aksesoris, dan Lainnya.
 
 ## Fitur
 

@@ -140,7 +140,7 @@ void main() {
     await tester.tap(find.byTooltip('Wishlist'));
     await pumpMs(tester, 600);
     expect(find.text('1 barang disimpan'), findsOneWidget);
-    expect(find.text('Kacamata Hitam Voyager'), findsOneWidget);
+    expect(find.text('Jaket Kulit Asli 90an'), findsOneWidget);
 
     await tester.tap(find.byTooltip('Hapus dari wishlist'));
     await pumpMs(tester, 600);
@@ -163,20 +163,20 @@ void main() {
     await pumpMs(tester, 300);
     expect(find.text('6 barang'), findsOneWidget);
 
-    await tester.enterText(find.byType(TextField).first, 'aurora');
+    await tester.enterText(find.byType(TextField).first, 'denim');
     await pumpMs(tester, 150);
     expect(find.text('1 barang'), findsOneWidget);
 
-    await tester.tap(find.text('Headphone Nirkabel Aurora'));
+    await tester.tap(find.text("Jaket Denim Levi's 70507"));
     await pumpMs(tester, 600);
     expect(find.text('Detail barang'), findsOneWidget);
-    expect(find.text('Rp 550.000'), findsWidgets);
+    expect(find.text('Rp 385.000'), findsWidgets);
     expect(find.byTooltip('Simpan ke wishlist'), findsOneWidget);
 
     await tester.tap(find.text('Chat penjual'));
     await pumpMs(tester, 700);
     expect(find.text('Seller Cool'), findsOneWidget);
-    expect(find.text('Halo, headphone Aurora ini masih ada?'), findsOneWidget);
+    expect(find.text("Halo, jaket denim Levi's ini masih ada?"), findsOneWidget);
     expect(find.text('Boleh nego sedikit, kak?'), findsOneWidget);
 
     await tester.enterText(find.byKey(const ValueKey('chat-composer')), 'Masih bisa nego ke 500 ribu?');
@@ -209,7 +209,7 @@ void main() {
 
     await tester.tap(find.text('Chat'));
     await pumpMs(tester, 300);
-    expect(find.text('Headphone Nirkabel Aurora'), findsOneWidget);
+    expect(find.text("Jaket Denim Levi's 70507"), findsOneWidget);
     expect(find.text('Seller Cool'), findsOneWidget);
     expect(find.text('Boleh nego sedikit, kak?'), findsOneWidget);
     await drainSnackBars(tester);
@@ -222,7 +222,7 @@ void main() {
     await tester.tap(find.text('Chat'));
     await pumpMs(tester, 300);
     expect(find.text('Tanya stok dan tawar harga langsung ke penjual.'), findsOneWidget);
-    expect(find.text('Headphone Nirkabel Aurora'), findsOneWidget);
+    expect(find.text("Jaket Denim Levi's 70507"), findsOneWidget);
     expect(find.text('Seller Cool'), findsOneWidget);
     expect(find.text('Boleh nego sedikit, kak?'), findsOneWidget);
 
@@ -474,17 +474,17 @@ void main() {
     await tester.tap(find.text('Chat'));
     await pumpMs(tester, 350);
     expect(find.text('Pesan pembeli soal barang kamu.'), findsOneWidget);
-    expect(find.text('Headphone Nirkabel Aurora'), findsOneWidget);
+    expect(find.text("Jaket Denim Levi's 70507"), findsOneWidget);
     expect(find.text('Budi Santoso'), findsOneWidget);
     expect(find.text('Boleh nego sedikit, kak?'), findsOneWidget);
     expect(tester.element(find.byType(MaterialApp)).read<ChatProvider>().totalUnread, 1);
 
-    await tester.tap(find.text('Headphone Nirkabel Aurora'));
+    await tester.tap(find.text("Jaket Denim Levi's 70507"));
     await pumpMs(tester, 700);
     expect(find.text('Budi Santoso'), findsOneWidget);
-    expect(find.text('Halo, headphone Aurora ini masih ada?'), findsOneWidget);
+    expect(find.text("Halo, jaket denim Levi's ini masih ada?"), findsOneWidget);
     expect(
-      find.text('Masih ada, kak. Kondisi mulus, lengkap dengan kotak.'),
+      find.text('Masih ada, kak. Kondisi mulus, semua kancing lengkap.'),
       findsOneWidget,
     );
     expect(tester.element(find.byType(MaterialApp)).read<ChatProvider>().totalUnread, 0);

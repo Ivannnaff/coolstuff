@@ -3,9 +3,8 @@ import '../utils/formatters.dart' as fmt;
 const List<String> kCategories = [
   'Outerwear',
   'Atasan',
-  'Sepatu',
-  'Tas',
-  'Elektronik',
+  'Bawahan',
+  'Dress',
   'Aksesoris',
   'Lainnya',
 ];
