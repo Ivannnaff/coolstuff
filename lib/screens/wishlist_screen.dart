@@ -91,7 +91,7 @@ class WishlistScreen extends StatelessWidget {
                           child: Text(
                             '${items.length} barang disimpan',
                             style: const TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 13.5,
                               fontWeight: FontWeight.w500,
                               color: AppColors.muted,

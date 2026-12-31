@@ -9,7 +9,7 @@ import 'screens/login_screen.dart';
 import 'screens/main_shell.dart';
 import 'screens/splash_screen.dart';
 import 'state/auth_provider.dart';
-import 'state/chat_provider.dart';
+import 'state/chat_provider.dart';  
 import 'state/items_provider.dart';
 import 'state/wishlist_provider.dart';
 import 'theme/app_theme.dart';

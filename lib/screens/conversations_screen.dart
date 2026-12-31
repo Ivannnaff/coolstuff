@@ -231,7 +231,7 @@ class _ConversationTile extends StatelessWidget {
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 12,
                               height: 1.3,
                               fontWeight: FontWeight.w500,
@@ -243,7 +243,7 @@ class _ConversationTile extends StatelessWidget {
                         Text(
                           formatChatTimestamp(conversation.activityAt),
                           style: const TextStyle(
-                            fontFamily: 'PlusJakartaSans',
+                            fontFamily: 'Montserrat',
                             fontSize: 11.5,
                             height: 1.3,
                             fontWeight: FontWeight.w500,
@@ -265,7 +265,7 @@ class _ConversationTile extends StatelessWidget {
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 15,
                               height: 1.3,
                               fontWeight: hasUnread ? FontWeight.w800 : FontWeight.w700,
@@ -284,7 +284,7 @@ class _ConversationTile extends StatelessWidget {
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 13,
                               height: 1.35,
                               fontWeight: hasUnread ? FontWeight.w700 : FontWeight.w400,

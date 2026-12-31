@@ -228,7 +228,7 @@ class _ActivationScreenState extends State<ActivationScreen> {
                           ],
                           textAlign: TextAlign.center,
                           style: const TextStyle(
-                            fontFamily: 'PlusJakartaSans',
+                            fontFamily: 'Montserrat',
                             fontSize: 26,
                             fontWeight: FontWeight.w800,
                             letterSpacing: 10,
@@ -265,7 +265,7 @@ class _ActivationScreenState extends State<ActivationScreen> {
                                 ? 'Kirim ulang dalam $_cooldown dtk'
                                 : 'Belum menerima kode?',
                             style: const TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 13,
                               fontWeight: FontWeight.w500,
                               color: AppColors.muted,
@@ -319,7 +319,7 @@ class _DemoOtpCard extends StatelessWidget {
               const Text(
                 'Kode OTP mode demo',
                 style: TextStyle(
-                  fontFamily: 'PlusJakartaSans',
+                  fontFamily: 'Montserrat',
                   fontSize: 12.5,
                   fontWeight: FontWeight.w700,
                   color: AppColors.accentDeep,
@@ -331,7 +331,7 @@ class _DemoOtpCard extends StatelessWidget {
           Text(
             code,
             style: const TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 30,
               height: 1.15,
               fontWeight: FontWeight.w800,
@@ -343,7 +343,7 @@ class _DemoOtpCard extends StatelessWidget {
           const Text(
             'Di backend asli, kode ini dikirim ke email atau tercetak di console server.',
             style: TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 12,
               height: 1.45,
               color: AppColors.muted,

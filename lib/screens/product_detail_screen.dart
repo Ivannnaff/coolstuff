@@ -149,7 +149,7 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                           Text(
                             live.formattedPrice,
                             style: const TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 27,
                               height: 1.15,
                               fontWeight: FontWeight.w800,
@@ -161,7 +161,7 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                             Text(
                               live.formattedOriginalPrice,
                               style: const TextStyle(
-                                fontFamily: 'PlusJakartaSans',
+                                fontFamily: 'Montserrat',
                                 fontSize: 14,
                                 fontWeight: FontWeight.w500,
                                 color: AppColors.muted,
@@ -176,7 +176,7 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                       Text(
                         live.title,
                         style: const TextStyle(
-                          fontFamily: 'PlusJakartaSans',
+                          fontFamily: 'Montserrat',
                           fontSize: 22,
                           height: 1.28,
                           fontWeight: FontWeight.w800,
@@ -202,7 +202,7 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                                     : 'Tersedia ${live.stock} barang')
                                 : 'Stok habis',
                             style: TextStyle(
-                              fontFamily: 'PlusJakartaSans',
+                              fontFamily: 'Montserrat',
                               fontSize: 13,
                               fontWeight: FontWeight.w600,
                               color: live.inStock ? AppColors.muted : AppColors.danger,
@@ -220,7 +220,7 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                       const Text(
                         'Deskripsi',
                         style: TextStyle(
-                          fontFamily: 'PlusJakartaSans',
+                          fontFamily: 'Montserrat',
                           fontSize: 15,
                           fontWeight: FontWeight.w800,
                           color: AppColors.ink,
@@ -230,7 +230,7 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                       Text(
                         live.description,
                         style: const TextStyle(
-                          fontFamily: 'PlusJakartaSans',
+                          fontFamily: 'Montserrat',
                           fontSize: 15,
                           height: 1.6,
                           color: Color(0xFF3F3B37),
@@ -323,14 +323,14 @@ class _MetaPill extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
       decoration: BoxDecoration(
-        color: dark ? AppColors.ink : AppColors.surface,
+        color: dark ? AppColors.primary : AppColors.surface,
         borderRadius: BorderRadius.circular(8),
         border: dark ? null : Border.all(color: AppColors.line),
       ),
       child: Text(
         label,
         style: TextStyle(
-          fontFamily: 'PlusJakartaSans',
+          fontFamily: 'Montserrat',
           fontSize: 12,
           height: 1.2,
           fontWeight: FontWeight.w700,
@@ -377,7 +377,7 @@ class _SellerCard extends StatelessWidget {
             child: Text(
               _initials,
               style: const TextStyle(
-                fontFamily: 'PlusJakartaSans',
+                fontFamily: 'Montserrat',
                 fontSize: 13.5,
                 fontWeight: FontWeight.w800,
                 color: Colors.white,
@@ -394,7 +394,7 @@ class _SellerCard extends StatelessWidget {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                    fontFamily: 'PlusJakartaSans',
+                    fontFamily: 'Montserrat',
                     fontSize: 14.5,
                     fontWeight: FontWeight.w700,
                     color: AppColors.ink,
@@ -405,7 +405,7 @@ class _SellerCard extends StatelessWidget {
                   const Text(
                     'Barang milik kamu',
                     style: TextStyle(
-                      fontFamily: 'PlusJakartaSans',
+                      fontFamily: 'Montserrat',
                       fontSize: 12.5,
                       fontWeight: FontWeight.w500,
                       color: AppColors.muted,
@@ -420,7 +420,7 @@ class _SellerCard extends StatelessWidget {
                         const Text(
                           'Online',
                           style: TextStyle(
-                            fontFamily: 'PlusJakartaSans',
+                            fontFamily: 'Montserrat',
                             fontSize: 12.5,
                             fontWeight: FontWeight.w600,
                             color: AppColors.ink,
@@ -430,7 +430,7 @@ class _SellerCard extends StatelessWidget {
                         const Text(
                           'Sedang offline',
                           style: TextStyle(
-                            fontFamily: 'PlusJakartaSans',
+                            fontFamily: 'Montserrat',
                             fontSize: 12.5,
                             fontWeight: FontWeight.w500,
                             color: AppColors.muted,
@@ -450,7 +450,7 @@ class _SellerCard extends StatelessWidget {
             child: const Text(
               'Penjual',
               style: TextStyle(
-                fontFamily: 'PlusJakartaSans',
+                fontFamily: 'Montserrat',
                 fontSize: 11.5,
                 fontWeight: FontWeight.w700,
                 color: AppColors.ink,
@@ -480,7 +480,7 @@ class _HowToBuyCard extends StatelessWidget {
           Text(
             'Cara beli',
             style: TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 14,
               fontWeight: FontWeight.w800,
               color: AppColors.ink,
@@ -490,7 +490,7 @@ class _HowToBuyCard extends StatelessWidget {
           Text(
             'Transaksi diatur langsung dengan penjual lewat chat.',
             style: TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 12.5,
               height: 1.45,
               color: AppColors.muted,
@@ -525,7 +525,7 @@ class _BuyStep extends StatelessWidget {
           child: Text(
             number,
             style: const TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 11.5,
               fontWeight: FontWeight.w800,
               color: AppColors.ink,
@@ -539,7 +539,7 @@ class _BuyStep extends StatelessWidget {
             child: Text(
               text,
               style: const TextStyle(
-                fontFamily: 'PlusJakartaSans',
+                fontFamily: 'Montserrat',
                 fontSize: 13,
                 height: 1.45,
                 fontWeight: FontWeight.w500,

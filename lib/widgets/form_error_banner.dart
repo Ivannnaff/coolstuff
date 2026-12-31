@@ -29,7 +29,7 @@ class FormErrorBanner extends StatelessWidget {
               child: Text(
                 message,
                 style: const TextStyle(
-                  fontFamily: 'PlusJakartaSans',
+                  fontFamily: 'Montserrat',
                   fontSize: 13,
                   height: 1.4,
                   fontWeight: FontWeight.w500,
@@ -70,7 +70,7 @@ class FormInfoBox extends StatelessWidget {
             child: Text(
               message,
               style: const TextStyle(
-                fontFamily: 'PlusJakartaSans',
+                fontFamily: 'Montserrat',
                 fontSize: 12.5,
                 height: 1.45,
                 fontWeight: FontWeight.w500,

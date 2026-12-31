@@ -28,7 +28,7 @@ class CountBadge extends StatelessWidget {
           child: Text(
             formatCountBadge(count),
             style: const TextStyle(
-              fontFamily: 'PlusJakartaSans',
+              fontFamily: 'Montserrat',
               fontSize: 10,
               height: 1.15,
               fontWeight: FontWeight.w800,

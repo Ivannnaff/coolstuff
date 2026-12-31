@@ -122,7 +122,7 @@ class _ManageProductsScreenState extends State<ManageProductsScreen> {
                             Text(
                               '${items.length} barang · Total stok $totalStock',
                               style: const TextStyle(
-                                fontFamily: 'PlusJakartaSans',
+                                fontFamily: 'Montserrat',
                                 fontSize: 12.5,
                                 height: 1.3,
                                 fontWeight: FontWeight.w600,
@@ -247,7 +247,7 @@ class _ManagedProductTile extends StatelessWidget {
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(
-                        fontFamily: 'PlusJakartaSans',
+                        fontFamily: 'Montserrat',
                         fontSize: 14,
                         height: 1.3,
                         fontWeight: FontWeight.w700,
@@ -258,7 +258,7 @@ class _ManagedProductTile extends StatelessWidget {
                     Text(
                       item.formattedPrice,
                       style: const TextStyle(
-                        fontFamily: 'PlusJakartaSans',
+                        fontFamily: 'Montserrat',
                         fontSize: 15,
                         height: 1.25,
                         fontWeight: FontWeight.w800,
@@ -271,7 +271,7 @@ class _ManagedProductTile extends StatelessWidget {
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: TextStyle(
-                        fontFamily: 'PlusJakartaSans',
+                        fontFamily: 'Montserrat',
                         fontSize: 12,
                         height: 1.3,
                         fontWeight: FontWeight.w500,
@@ -350,7 +350,7 @@ class _TileAction extends StatelessWidget {
                     Text(
                       label,
                       style: TextStyle(
-                        fontFamily: 'PlusJakartaSans',
+                        fontFamily: 'Montserrat',
                         fontSize: 12.5,
                         height: 1.2,
                         fontWeight: FontWeight.w700,
